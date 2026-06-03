@@ -1,0 +1,14 @@
+{
+  "name": "task4_framework",
+  "version": "1.0.0",
+  "description": "Fault-tolerant web service with a state machine",
+  "type": "module",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "prom-client": "^15.1.2"
+  }
+}
